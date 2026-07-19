@@ -65,3 +65,7 @@ switch) always asks for confirmation first, so a misheard word can never
 trigger something real by accident.
 
 **Tech:** Python · Tkinter · Speech Recognition · Text-to-Speech · SMTP · Plugin Architecture
+
+`⚠️ Note`
+> 📄 Each project is self-contained with its own setup and usage instructions — refer to the `README.md` file within the respective project folder to run it.
+
