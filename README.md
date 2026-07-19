@@ -54,7 +54,7 @@ nudges you toward passwords that are actually hard to crack.
 
 ---
 
-### Voice Assistant
+### 🎙️ Voice Assistant
 A full-featured desktop voice assistant that understands both spoken and
 typed commands. Ask it the time, search the web, check the weather, send
 an email, set a reminder, or control a simulated smart home — all through
