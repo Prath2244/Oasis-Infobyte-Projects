@@ -1,0 +1,1 @@
+"""Voice assistant core package."""
